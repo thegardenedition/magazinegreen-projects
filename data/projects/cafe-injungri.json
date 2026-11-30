@@ -112,16 +112,6 @@
       "pins": []
     },
     {
-      "type": "image",
-      "id": "photo-5",
-      "heading": "",
-      "src": "/images/projects/cafe-injungri/photo-5.jpg",
-      "alt": "카페인중리 정원 사진 5",
-      "aspectRatio": "3 / 2",
-      "caption": "",
-      "pins": []
-    },
-    {
       "type": "text",
       "id": "credit",
       "heading": "크레딧",

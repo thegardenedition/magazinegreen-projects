@@ -108,26 +108,6 @@
       "pins": []
     },
     {
-      "type": "image",
-      "id": "photo-5",
-      "heading": "",
-      "src": "/images/projects/urikkot-soriwon/photo-5.jpg",
-      "alt": "우리‘꽃’ 소리원 정원 사진 5",
-      "aspectRatio": "3 / 2",
-      "caption": "",
-      "pins": []
-    },
-    {
-      "type": "image",
-      "id": "photo-6",
-      "heading": "",
-      "src": "/images/projects/urikkot-soriwon/photo-6.jpg",
-      "alt": "우리‘꽃’ 소리원 정원 사진 6",
-      "aspectRatio": "3 / 2",
-      "caption": "",
-      "pins": []
-    },
-    {
       "type": "text",
       "id": "credit",
       "heading": "크레딧",

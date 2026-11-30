@@ -92,16 +92,6 @@
       "pins": []
     },
     {
-      "type": "image",
-      "id": "photo-3",
-      "heading": "",
-      "src": "/images/projects/pocheon-winter-garden/photo-3.jpg",
-      "alt": "포천 국립수목원 ‘겨울정원’ 정원 사진 3",
-      "aspectRatio": "3 / 2",
-      "caption": "",
-      "pins": []
-    },
-    {
       "type": "text",
       "id": "credit",
       "heading": "크레딧",

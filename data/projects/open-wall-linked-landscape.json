@@ -98,16 +98,6 @@
       "pins": []
     },
     {
-      "type": "image",
-      "id": "photo-4",
-      "heading": "",
-      "src": "/images/projects/open-wall-linked-landscape/photo-4.jpg",
-      "alt": "Open Wall : Linked Landscape 정원 사진 4",
-      "aspectRatio": "3 / 2",
-      "caption": "",
-      "pins": []
-    },
-    {
       "type": "text",
       "id": "credit",
       "heading": "크레딧",

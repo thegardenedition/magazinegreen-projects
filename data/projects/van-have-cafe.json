@@ -83,20 +83,10 @@
     },
     {
       "type": "image",
-      "id": "photo-2",
-      "heading": "",
-      "src": "/images/projects/van-have-cafe/photo-2.jpg",
-      "alt": "반헤이브 카페 조경 정원 사진 2",
-      "aspectRatio": "3 / 2",
-      "caption": "",
-      "pins": []
-    },
-    {
-      "type": "image",
       "id": "photo-3",
       "heading": "",
       "src": "/images/projects/van-have-cafe/photo-3.jpg",
-      "alt": "반헤이브 카페 조경 정원 사진 3",
+      "alt": "반헤이브 카페 조경 정원 사진 2",
       "aspectRatio": "3 / 2",
       "caption": "",
       "pins": []
@@ -106,7 +96,7 @@
       "id": "photo-4",
       "heading": "",
       "src": "/images/projects/van-have-cafe/photo-4.jpg",
-      "alt": "반헤이브 카페 조경 정원 사진 4",
+      "alt": "반헤이브 카페 조경 정원 사진 3",
       "aspectRatio": "3 / 2",
       "caption": "",
       "pins": []
@@ -116,7 +106,7 @@
       "id": "photo-5",
       "heading": "",
       "src": "/images/projects/van-have-cafe/photo-5.jpg",
-      "alt": "반헤이브 카페 조경 정원 사진 5",
+      "alt": "반헤이브 카페 조경 정원 사진 4",
       "aspectRatio": "3 / 2",
       "caption": "",
       "pins": []

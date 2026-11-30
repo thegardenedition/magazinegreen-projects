@@ -98,16 +98,6 @@
       "pins": []
     },
     {
-      "type": "image",
-      "id": "photo-4",
-      "heading": "",
-      "src": "/images/projects/birds-terrace/photo-4.jpg",
-      "alt": "새들이 찾아오는 테라스 정원 사진 4",
-      "aspectRatio": "3 / 2",
-      "caption": "",
-      "pins": []
-    },
-    {
       "type": "text",
       "id": "credit",
       "heading": "크레딧",

@@ -108,16 +108,6 @@
       "pins": []
     },
     {
-      "type": "image",
-      "id": "photo-5",
-      "heading": "",
-      "src": "/images/projects/lh-public-garden/photo-5.jpg",
-      "alt": "LH공공정원 정원 사진 5",
-      "aspectRatio": "3 / 2",
-      "caption": "",
-      "pins": []
-    },
-    {
       "type": "text",
       "id": "credit",
       "heading": "크레딧",

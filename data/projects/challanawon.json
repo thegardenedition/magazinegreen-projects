@@ -78,16 +78,6 @@
       "body": "<p>걷기를 전제로 한 찰나원을 걸으며 우리는 세상과 만나고 풍경을 감상하게 된다. 순간이 시간이 되고 시간이 세월이 되고, 세월은 추억이 된다.</p>\n<p>삶의 소중함을 담고 자연과 사람을 엮으며, 정원의 안과 밖의 다이나믹한 풍경을 보게 함으로써 삶의 여유로움과 일상의 작은 행복과 즐거움을 찾을 수 있을 것이다.</p>"
     },
     {
-      "type": "image",
-      "id": "photo-2",
-      "heading": "",
-      "src": "/images/projects/challanawon/photo-2.jpg",
-      "alt": "찰나원 정원 사진 2",
-      "aspectRatio": "3 / 2",
-      "caption": "",
-      "pins": []
-    },
-    {
       "type": "text",
       "id": "credit",
       "heading": "크레딧",
