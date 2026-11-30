@@ -24,6 +24,8 @@ interface MetaWithCoords {
   category: string;
   location: string;
   thumbnail: string;
+  subtitle?: string;
+  locationNote?: string;
   lat?: number;
   lng?: number;
 }
@@ -40,6 +42,9 @@ export async function GET() {
       lat: p.meta.lat,
       lng: p.meta.lng,
       thumbnail: p.meta.thumbnail,
+      // 지도의 설명 카드용. locationNote 가 있으면 좌표가 대략적이라는 뜻이다.
+      subtitle: p.meta.subtitle,
+      locationNote: p.meta.locationNote,
       url: `https://projects.magazinegreen.co.kr/projects/${p.slug}`,
     }));
 

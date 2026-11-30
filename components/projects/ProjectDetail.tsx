@@ -70,6 +70,8 @@ export interface ProjectMeta {
   /** 좌표가 정확한 대지 위치가 아닐 때(시·군·구 대표점, 시설 대표점, 필지 근처 근사) 상세 위치 블록에 한 줄로 밝히는 문구.
    *  있으면 「대략적인 위치」 표시가 함께 붙는다. 정확한 좌표면 비워 둔다. */
   locationNote?: string;
+  /** 지도에서 열 때의 확대 단계(카카오 level 3~8, 작을수록 확대). 위치가 대략적일수록 큰 값. */
+  mapLevel?: number;
   /** 가든맵 REGION_LIST(시·도 17개) 중 하나. location(자유 텍스트)과 별개로
    *  필터링 전용 — location의 표기·형식은 그대로 둔다(가든맵 /api/projects 호환). */
   region: string;
@@ -229,15 +231,21 @@ const CATEGORY_EN: Record<string, string> = {
 };
 
 function LocationBlock({
+  slug,
+  title,
   location,
   lat,
   lng,
   note,
+  mapLevel,
 }: {
+  slug: string;
+  title: string;
   location: string;
   lat: number;
   lng: number;
   note?: string;
+  mapLevel?: number;
 }) {
   return (
     <section
@@ -262,7 +270,7 @@ function LocationBlock({
         {note && <p className="mt-2 break-keep text-[13px] leading-relaxed text-[#5a5a55]">{note}</p>}
       </div>
       <a
-        href={buildMapLink(lat, lng)}
+        href={buildMapLink({ slug, lat, lng, title, location, locationNote: note, mapLevel })}
         className="group inline-flex shrink-0 items-stretch self-start border border-[#0B5345] text-[14px] font-semibold text-[#0B5345] transition-colors duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] hover:bg-[#0B5345] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0B5345] sm:self-auto"
       >
         <span className="flex min-h-[46px] items-center px-5">지도에서 보기</span>
@@ -839,7 +847,15 @@ export default function ProjectDetail({ data, onPinNavigate }: ProjectDetailProp
           ))}
 
           {typeof meta.lat === 'number' && typeof meta.lng === 'number' && (
-            <LocationBlock location={meta.location} lat={meta.lat} lng={meta.lng} note={meta.locationNote} />
+            <LocationBlock
+              slug={data.slug}
+              title={meta.title}
+              location={meta.location}
+              lat={meta.lat}
+              lng={meta.lng}
+              note={meta.locationNote}
+              mapLevel={meta.mapLevel}
+            />
           )}
           {/* [11-03] 견적은 채널그린에서만 받는 방침이라 입구를 내렸다. LeadEntry·LeadModal 은 보관 — 되살릴 때 이 자리에 <LeadEntry slug={data.slug} /> */}
 

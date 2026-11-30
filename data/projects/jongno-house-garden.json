@@ -9,6 +9,7 @@
     "lat": 37.5729,
     "lng": 126.9794,
     "locationNote": "개인 주택이라 정확한 위치는 공개하지 않고, 종로구 대표 위치로 표시합니다.",
+    "mapLevel": 6,
     "region": "서울",
     "pick": true,
     "heroImage": "/images/projects/jongno-house-garden/hero.jpg",

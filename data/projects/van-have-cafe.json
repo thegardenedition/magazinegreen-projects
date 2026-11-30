@@ -9,6 +9,7 @@
     "lat": 35.23860,
     "lng": 126.89530,
     "locationNote": "필지 근처로 환산한 위치입니다. 실제 위치와 수십 미터 차이가 날 수 있습니다.",
+    "mapLevel": 3,
     "region": "광주",
     "pick": false,
     "heroImage": "/images/projects/van-have-cafe/hero.jpg",

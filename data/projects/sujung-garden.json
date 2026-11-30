@@ -9,6 +9,7 @@
     "lat": 35.5487,
     "lng": 129.2912,
     "locationNote": "태화강 국가정원 대표 위치로 표시합니다. 정원의 정확한 위치와 다를 수 있습니다.",
+    "mapLevel": 4,
     "region": "울산",
     "pick": false,
     "heroImage": "/images/projects/sujung-garden/hero.jpg",

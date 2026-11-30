@@ -11,6 +11,7 @@
     "lat": 37.7486,
     "lng": 127.1724,
     "locationNote": "국립수목원 대표 위치로 표시합니다. 정원의 정확한 위치와 다를 수 있습니다.",
+    "mapLevel": 4,
     "heroImage": "/images/projects/pocheon-winter-garden/hero.jpg",
     "thumbnail": "/images/projects/pocheon-winter-garden/thumb.jpg",
     "publishedAt": "2023-12-07",
