@@ -1,0 +1,117 @@
+{
+  "id": "gyeongoewon",
+  "slug": "gyeongoewon",
+  "meta": {
+    "title": "경외원",
+    "subtitle": "경외의 연못에 담긴 물은 검단의 검은 갯벌을 상징하며 엄숙한 분위기를 자아낸다.",
+    "category": "오픈스페이스",
+    "location": "인천 검단",
+    "region": "인천",
+    "pick": true,
+    "heroImage": "/images/projects/gyeongoewon/hero.jpg",
+    "thumbnail": "/images/projects/gyeongoewon/thumb.jpg",
+    "publishedAt": "2023-11-15",
+    "readingTime": 3,
+    "credit": {
+      "design": "이주은",
+      "photography": "유청오, 나창호",
+      "editor": "채널그린"
+    },
+    "specs": [
+      {
+        "icon": "style",
+        "label": "분류",
+        "value": "오픈스페이스",
+        "unit": ""
+      },
+      {
+        "icon": "area",
+        "label": "대상지",
+        "value": "인천 검단",
+        "unit": ""
+      },
+      {
+        "icon": "completed",
+        "label": "시공",
+        "value": "공간이오",
+        "unit": ""
+      },
+      {
+        "icon": "duration",
+        "label": "공개",
+        "value": "2023.11",
+        "unit": ""
+      }
+    ]
+  },
+  "navigation": {
+    "prev": {
+      "slug": "open-wall-linked-landscape",
+      "title": "Open Wall : Linked Landscape"
+    },
+    "next": {
+      "slug": "before-sunset",
+      "title": "Before Sunset"
+    }
+  },
+  "contentBlocks": [
+    {
+      "type": "text",
+      "id": "intro",
+      "heading": "프로젝트 소개",
+      "body": "<p>경외의 연못에 담긴 물은 검단의 검은 갯벌을 상징하며 엄숙한 분위기를 자아낸다. 잔잔한 물소리는 물을 부드럽지만 두려워해야 하고 더불어 소중하게 다뤄야 하는 존재로 느끼게 한다. 담장 안으로 들어서면 이 연못에서 넘친 물이 지면으로 떨어지며 나는 소리가 들려오고, 이는 자연이 주는 소리에 귀 기울이게 만든다.</p>\n<p>과거에는 두려워하고 공경해야 하는 경외의 대상이 하늘이었다. 하지만 과학이 발달하면서 사람들은 물순환 시스템이 무너져 이상 기후, 생태계 파괴가 일어난다는 사실을 알게 됐다. 이제 물은 인간과 자연의 공존을 위해 존경과 두려움의 대상이 되어야 한다. 하늘에 제사를 지내던 검단에서 경외의 새로운 대상이 된 물을 정원에 담고자 했다.</p>"
+    },
+    {
+      "type": "image",
+      "id": "photo-1",
+      "heading": "",
+      "src": "/images/projects/gyeongoewon/photo-1.jpg",
+      "alt": "경외원 정원 사진 1",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "text",
+      "id": "more",
+      "heading": "",
+      "body": "<p>진회색 도장 콘크리트로 담을 세워 경외의 정원, 자연의 정원, 자연과 인간의 경계를 만들었다. 대상지 한가운데의 경외의 정원은 단순하고 현대적인 구조물과 경외의 연못으로 이루어진다. 구조물은 인간의 과욕과 자연에 대한 자만심을 보여주는 요소다. 현대 과학의 산물인 유리섬유 보강 콘크리트를 소재로 사용하고, 인간의 욕심의 결정체를 구조물의 패턴으로 나타냈다.</p>\n<p>담장 바깥에는 수사해당화, 에키네시아, 꼬리풀 등 밝은 색채의 양지 식물을 심었다. 담장 안쪽의 정원은 그늘이 지는 차분한 분위기의 공간이다. 귀룽나무, 물푸레나무, 산벚나무, 물철쭉, 백당나무, 산수국 등 음지 식물을 심어 물을 향한 경외감을 고취시킬 수 있는 분위기를 연출했다.</p>"
+    },
+    {
+      "type": "image",
+      "id": "photo-2",
+      "heading": "",
+      "src": "/images/projects/gyeongoewon/photo-2.jpg",
+      "alt": "경외원 정원 사진 2",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "image",
+      "id": "photo-3",
+      "heading": "",
+      "src": "/images/projects/gyeongoewon/photo-3.jpg",
+      "alt": "경외원 정원 사진 3",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "image",
+      "id": "photo-4",
+      "heading": "",
+      "src": "/images/projects/gyeongoewon/photo-4.jpg",
+      "alt": "경외원 정원 사진 4",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "text",
+      "id": "credit",
+      "heading": "크레딧",
+      "body": "<p>클라이언트 LH · 디자인 이주은 · 시공 공간이오 · 사진 유청오, 나창호</p><p>출처 채널그린 포트폴리오</p>"
+    }
+  ]
+}

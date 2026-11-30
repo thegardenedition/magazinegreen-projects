@@ -1,0 +1,130 @@
+{
+  "id": "van-have-cafe",
+  "slug": "van-have-cafe",
+  "meta": {
+    "title": "반헤이브 카페 조경",
+    "subtitle": "광주광역시 북구 용전동에 위치한 카페로서, “VAN HAVE(덴마크어: 물의 정원)”라는 컨셉으로 조성된 카페공간이다.",
+    "category": "상업공간",
+    "location": "광주 북구 용전동",
+    "lat": 35.23860,
+    "lng": 126.89530,
+    "locationNote": "필지 근처로 환산한 위치입니다. 실제 위치와 수십 미터 차이가 날 수 있습니다.",
+    "region": "광주",
+    "pick": false,
+    "heroImage": "/images/projects/van-have-cafe/hero.jpg",
+    "thumbnail": "/images/projects/van-have-cafe/thumb.jpg",
+    "publishedAt": "2023-12-07",
+    "readingTime": 3,
+    "credit": {
+      "design": "김수린",
+      "photography": "안상순",
+      "editor": "채널그린"
+    },
+    "specs": [
+      {
+        "icon": "style",
+        "label": "분류",
+        "value": "상업공간",
+        "unit": ""
+      },
+      {
+        "icon": "area",
+        "label": "대상지",
+        "value": "광주 북구 용전동",
+        "unit": ""
+      },
+      {
+        "icon": "completed",
+        "label": "시공",
+        "value": "공간시공 에이원",
+        "unit": ""
+      },
+      {
+        "icon": "duration",
+        "label": "공개",
+        "value": "2023.12",
+        "unit": ""
+      }
+    ]
+  },
+  "navigation": {
+    "prev": {
+      "slug": "pocheon-winter-garden",
+      "title": "포천 국립수목원 ‘겨울정원’"
+    },
+    "next": {
+      "slug": "birds-terrace",
+      "title": "새들이 찾아오는 테라스"
+    }
+  },
+  "contentBlocks": [
+    {
+      "type": "text",
+      "id": "intro",
+      "heading": "프로젝트 소개",
+      "body": "<p>광주광역시 북구 용전동에 위치한 카페로서, “VAN HAVE(덴마크어: 물의 정원)”라는 컨셉으로 조성된 카페공간이다.</p>\n<p>넓은 수로가 카페건물을 둘러싸고 있는데, 기존의 수로는 콘크리트 위에 흑자갈로 마감이 되어있었다. 하지만 방수가 제대로 되지 않았는지 물을 받아도 물 수위가 낮아져 누수가 이루어지고 있었고, 수로 안의 흑자갈들은 여름에 녹조가 끼어 계속 씻어내주어야 하는데 흑자갈을 빼고 씻고 다시 넣고 하는 관리하기가 힘들다는 카페 대표님의 토로가 있었다.</p>"
+    },
+    {
+      "type": "image",
+      "id": "photo-1",
+      "heading": "",
+      "src": "/images/projects/van-have-cafe/photo-1.jpg",
+      "alt": "반헤이브 카페 조경 정원 사진 1",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "text",
+      "id": "more",
+      "heading": "",
+      "body": "<p>이에 따라 자동으로 물 순환이 이루어질 수 있도록 수로펌프시설을 수로에 설치하고, 그 위에 스테인레스판으로 새로 물 수반을 제작하여 누수를 잡고, 그 위에 물의 효과를 극대화 시킬 수 있는 물결무늬 철판을 설치하여 마감하였다.</p>\n<p>또한 기존에 그라스 위주로 식재되어 있어 가을이 아닌 계절에는 조경공간이 황량해 보인다는 페인포인트(pain point)를 듣고, 에메랄드그린(상록교목)으로 사계절 푸르르고 깔끔해 보이는 조경공간을 연출하였다. 또한 기존의 이동식 파고라가 바람에 의해 자주 뒤집어져 관리가 힘들다는 단점이 있어, 고정식 파고라를 설계하여 관리가 용이하도록 만들었다.</p>"
+    },
+    {
+      "type": "image",
+      "id": "photo-2",
+      "heading": "",
+      "src": "/images/projects/van-have-cafe/photo-2.jpg",
+      "alt": "반헤이브 카페 조경 정원 사진 2",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "image",
+      "id": "photo-3",
+      "heading": "",
+      "src": "/images/projects/van-have-cafe/photo-3.jpg",
+      "alt": "반헤이브 카페 조경 정원 사진 3",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "image",
+      "id": "photo-4",
+      "heading": "",
+      "src": "/images/projects/van-have-cafe/photo-4.jpg",
+      "alt": "반헤이브 카페 조경 정원 사진 4",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "image",
+      "id": "photo-5",
+      "heading": "",
+      "src": "/images/projects/van-have-cafe/photo-5.jpg",
+      "alt": "반헤이브 카페 조경 정원 사진 5",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "text",
+      "id": "credit",
+      "heading": "크레딧",
+      "body": "<p>클라이언트 반헤이브 · 디자인 김수린 · 시공 공간시공 에이원 · 사진 안상순</p><p>출처 채널그린 포트폴리오</p>"
+    }
+  ]
+}

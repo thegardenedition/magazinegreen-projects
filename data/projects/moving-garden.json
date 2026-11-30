@@ -1,0 +1,107 @@
+{
+  "id": "moving-garden",
+  "slug": "moving-garden",
+  "meta": {
+    "title": "움직이는 정원",
+    "subtitle": "‘움직이는 정원’은 도시의 옥상정원이나 자투리 공간이나 협소한 장소에서도 적용할 수 있는 실용 정원이다.",
+    "category": "오픈스페이스",
+    "location": "전남 순천",
+    "region": "전남",
+    "pick": false,
+    "heroImage": "/images/projects/moving-garden/hero.jpg",
+    "thumbnail": "/images/projects/moving-garden/thumb.jpg",
+    "publishedAt": "2023-11-29",
+    "readingTime": 3,
+    "credit": {
+      "design": "김효성",
+      "photography": "김효성",
+      "editor": "채널그린"
+    },
+    "specs": [
+      {
+        "icon": "style",
+        "label": "분류",
+        "value": "오픈스페이스",
+        "unit": ""
+      },
+      {
+        "icon": "area",
+        "label": "대상지",
+        "value": "전남 순천",
+        "unit": ""
+      },
+      {
+        "icon": "completed",
+        "label": "시공",
+        "value": "김효성",
+        "unit": ""
+      },
+      {
+        "icon": "duration",
+        "label": "공개",
+        "value": "2023.11",
+        "unit": ""
+      }
+    ]
+  },
+  "navigation": {
+    "prev": {
+      "slug": "challanawon",
+      "title": "찰나원"
+    },
+    "next": {
+      "slug": "j-house",
+      "title": "J HOUSE"
+    }
+  },
+  "contentBlocks": [
+    {
+      "type": "text",
+      "id": "intro",
+      "heading": "프로젝트 소개",
+      "body": "<p>‘움직이는 정원’은 도시의 옥상정원이나 자투리 공간이나 협소한 장소에서도 적용할 수 있는 실용 정원이다. 단순히 바라보는 정원이 아니라 누구나 들어와서 변화를 줄 수 있다.</p>\n<p>움직이는 정원은 15개의 움직이는 플랜터가 퍼즐조각처럼 맞춰져 있어서 자유롭게 플랜터를 조합하거나 맞춰볼 수 있다. 바닥에 바퀴가 있어서 마음대로 움직일 수 있다는 점은 정원으로의 능동적인 참여를 유도한다.</p>"
+    },
+    {
+      "type": "image",
+      "id": "photo-1",
+      "heading": "",
+      "src": "/images/projects/moving-garden/photo-1.jpg",
+      "alt": "움직이는 정원 정원 사진 1",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "text",
+      "id": "more",
+      "heading": "",
+      "body": "<p>하나의 플랜터에 선반과 화분이라는 두 가지 기능을 부여해 실용적인 정원소재의 아이디어를 주고 있다. 정원의 한 쪽 면에 스틸프레임을 설치해 정원 안으로 끌어 담도록 연출하고, 프레임 안에서 바람에 흔들리는 나무 한그루를 감상할 수 있도록 했다. 이 정원은 2015 대한민국 한평정원 페스티벌에서 우수상을 받았다.</p>"
+    },
+    {
+      "type": "image",
+      "id": "photo-2",
+      "heading": "",
+      "src": "/images/projects/moving-garden/photo-2.jpg",
+      "alt": "움직이는 정원 정원 사진 2",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "image",
+      "id": "photo-3",
+      "heading": "",
+      "src": "/images/projects/moving-garden/photo-3.jpg",
+      "alt": "움직이는 정원 정원 사진 3",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "text",
+      "id": "credit",
+      "heading": "크레딧",
+      "body": "<p>클라이언트 순천시 · 디자인 김효성 · 시공 김효성 · 사진 김효성</p><p>출처 채널그린 포트폴리오</p>"
+    }
+  ]
+}

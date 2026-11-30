@@ -67,6 +67,9 @@ export interface ProjectMeta {
   /** 정원 위치 좌표. 둘 다 있을 때만 상세에 「지도에서 보기」가 나온다. */
   lat?: number;
   lng?: number;
+  /** 좌표가 정확한 대지 위치가 아닐 때(시·군·구 대표점, 시설 대표점, 필지 근처 근사) 상세 위치 블록에 한 줄로 밝히는 문구.
+   *  있으면 「대략적인 위치」 표시가 함께 붙는다. 정확한 좌표면 비워 둔다. */
+  locationNote?: string;
   /** 가든맵 REGION_LIST(시·도 17개) 중 하나. location(자유 텍스트)과 별개로
    *  필터링 전용 — location의 표기·형식은 그대로 둔다(가든맵 /api/projects 호환). */
   region: string;
@@ -225,7 +228,17 @@ const CATEGORY_EN: Record<string, string> = {
   오픈스페이스: 'Open Space',
 };
 
-function LocationBlock({ location, lat, lng }: { location: string; lat: number; lng: number }) {
+function LocationBlock({
+  location,
+  lat,
+  lng,
+  note,
+}: {
+  location: string;
+  lat: number;
+  lng: number;
+  note?: string;
+}) {
   return (
     <section
       aria-labelledby="project-location"
@@ -234,6 +247,11 @@ function LocationBlock({ location, lat, lng }: { location: string; lat: number; 
       <div className="min-w-0">
         <p id="project-location" className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#0B5345]">
           Location · 위치
+          {note && (
+            <span className="ml-2 inline-flex items-center bg-[#0B5345]/[0.08] px-2 py-1 text-[11px] font-semibold tracking-normal text-[#0B5345]">
+              대략적인 위치
+            </span>
+          )}
         </p>
         <p className="mt-2 break-keep font-semibold tracking-[-0.02em] text-[18px] leading-snug text-[#1c1c1a]">
           {location}
@@ -241,6 +259,7 @@ function LocationBlock({ location, lat, lng }: { location: string; lat: number; 
         <p className="mt-1 break-keep text-[14px] leading-relaxed text-[#5a5a55]">
           이 정원이 있는 곳을 지도에서 보고, 주변 조경회사도 찾아보세요.
         </p>
+        {note && <p className="mt-2 break-keep text-[13px] leading-relaxed text-[#5a5a55]">{note}</p>}
       </div>
       <a
         href={buildMapLink(lat, lng)}
@@ -820,7 +839,7 @@ export default function ProjectDetail({ data, onPinNavigate }: ProjectDetailProp
           ))}
 
           {typeof meta.lat === 'number' && typeof meta.lng === 'number' && (
-            <LocationBlock location={meta.location} lat={meta.lat} lng={meta.lng} />
+            <LocationBlock location={meta.location} lat={meta.lat} lng={meta.lng} note={meta.locationNote} />
           )}
           {/* [11-03] 견적은 채널그린에서만 받는 방침이라 입구를 내렸다. LeadEntry·LeadModal 은 보관 — 되살릴 때 이 자리에 <LeadEntry slug={data.slug} /> */}
 

@@ -1,0 +1,130 @@
+{
+  "id": "cafe-injungri",
+  "slug": "cafe-injungri",
+  "meta": {
+    "title": "카페인중리",
+    "subtitle": "동탄신도시 동쪽 무봉산 기슭에 자리한 브런치 카페다.",
+    "category": "상업공간",
+    "location": "경기 화성 동탄",
+    "lat": 37.20584,
+    "lng": 127.14067,
+    "locationNote": "필지 근처로 환산한 위치입니다. 실제 위치와 수십 미터 차이가 날 수 있습니다.",
+    "region": "경기",
+    "pick": false,
+    "heroImage": "/images/projects/cafe-injungri/hero.jpg",
+    "thumbnail": "/images/projects/cafe-injungri/thumb.jpg",
+    "publishedAt": "2023-11-24",
+    "readingTime": 3,
+    "credit": {
+      "design": "이주은",
+      "photography": "윤주열, 나창호",
+      "editor": "채널그린"
+    },
+    "specs": [
+      {
+        "icon": "style",
+        "label": "분류",
+        "value": "상업공간",
+        "unit": ""
+      },
+      {
+        "icon": "area",
+        "label": "대상지",
+        "value": "경기 화성 동탄",
+        "unit": ""
+      },
+      {
+        "icon": "completed",
+        "label": "시공",
+        "value": "공간이오",
+        "unit": ""
+      },
+      {
+        "icon": "duration",
+        "label": "공개",
+        "value": "2023.11",
+        "unit": ""
+      }
+    ]
+  },
+  "navigation": {
+    "prev": {
+      "slug": "simyeon-punggyeong",
+      "title": "심연풍경(深淵風景)"
+    },
+    "next": {
+      "slug": "home-camping-garden",
+      "title": "매일매일 즐기는 홈-캠핑"
+    }
+  },
+  "contentBlocks": [
+    {
+      "type": "text",
+      "id": "intro",
+      "heading": "프로젝트 소개",
+      "body": "<p>동탄신도시 동쪽 무봉산 기슭에 자리한 브런치 카페다. 평일에도 대기줄이 생길 정도로 많은 사람이 찾고 있는 핫플레이스이다. 손님들은 맛있는 커피와 브런치, 사계절 아름다운 정원으로 일상을 고단함을 잠시 잊는다.</p>\n<p>카페 뒤에는 전나무 숲으로 둘러싸여 있고, 전면부는 건물의 거대한 메스감이 방문객의 시선을 집중시킨다. 전나무숲과 카페의 경계부는 숲에서 건물로 연결되는 흐름으로 적극적인 형태의 쉐이드 가든을 조성했다. 건물에서 밖을 향하는 통유리로 풍성한 그늘정원이 펼쳐져있어서, 경사면에 우거진 전나무숲이 자연스럽게 배경이 되어준다. 건물 전면부는 방문객의 시선을 모으는 건물의 표정을 볼 수 있다. 이에 전면부에는 건물의 매스감을 감싸주는 심플한 그라스 정원을 조성했다. 건축물의 메스와 날카로움을 그라스의 부드러움으로 잡아냈다.</p>"
+    },
+    {
+      "type": "image",
+      "id": "photo-1",
+      "heading": "",
+      "src": "/images/projects/cafe-injungri/photo-1.jpg",
+      "alt": "카페인중리 정원 사진 1",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "text",
+      "id": "more",
+      "heading": "",
+      "body": "<p>카페인중리는 클라이언트와 가든디자이너의 대화로 나날이 풍성해지고 있다. 정원관리를 통해 빛이 잘드는 곳과 그렇지 못한 곳을 알게 되었고, 적합한 수종들을 함께 찾아가고 있다.</p>"
+    },
+    {
+      "type": "image",
+      "id": "photo-2",
+      "heading": "",
+      "src": "/images/projects/cafe-injungri/photo-2.jpg",
+      "alt": "카페인중리 정원 사진 2",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "image",
+      "id": "photo-3",
+      "heading": "",
+      "src": "/images/projects/cafe-injungri/photo-3.jpg",
+      "alt": "카페인중리 정원 사진 3",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "image",
+      "id": "photo-4",
+      "heading": "",
+      "src": "/images/projects/cafe-injungri/photo-4.jpg",
+      "alt": "카페인중리 정원 사진 4",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "image",
+      "id": "photo-5",
+      "heading": "",
+      "src": "/images/projects/cafe-injungri/photo-5.jpg",
+      "alt": "카페인중리 정원 사진 5",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "text",
+      "id": "credit",
+      "heading": "크레딧",
+      "body": "<p>클라이언트 카페인중리 · 디자인 이주은 · 시공 공간이오 · 사진 윤주열, 나창호</p><p>출처 채널그린 포트폴리오</p>"
+    }
+  ]
+}

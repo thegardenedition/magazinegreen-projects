@@ -1,0 +1,117 @@
+{
+  "id": "badam-garden",
+  "slug": "badam-garden",
+  "meta": {
+    "title": "바담정원",
+    "subtitle": "이번 2023년 프로젝트는 춘천, 오산, 대전, 전주, 구미 등 전국 5개 권역, 총 25개소(권역당 5개소)에서 이루어졌…",
+    "category": "오픈스페이스",
+    "location": "경북 구미 다온숲",
+    "region": "경북",
+    "pick": false,
+    "heroImage": "/images/projects/badam-garden/hero.jpg",
+    "thumbnail": "/images/projects/badam-garden/thumb.jpg",
+    "publishedAt": "2023-12-07",
+    "readingTime": 3,
+    "credit": {
+      "design": "계명대 이음팀, 김수린(멘토)",
+      "photography": "채널그린",
+      "editor": "채널그린"
+    },
+    "specs": [
+      {
+        "icon": "style",
+        "label": "분류",
+        "value": "오픈스페이스",
+        "unit": ""
+      },
+      {
+        "icon": "area",
+        "label": "대상지",
+        "value": "경북 구미 다온숲",
+        "unit": ""
+      },
+      {
+        "icon": "completed",
+        "label": "시공",
+        "value": "계명대 이음팀",
+        "unit": ""
+      },
+      {
+        "icon": "duration",
+        "label": "공개",
+        "value": "2023.12",
+        "unit": ""
+      }
+    ]
+  },
+  "navigation": {
+    "prev": {
+      "slug": "lh-public-garden",
+      "title": "LH공공정원"
+    },
+    "next": {
+      "slug": "jageun-somang",
+      "title": "작은소망"
+    }
+  },
+  "contentBlocks": [
+    {
+      "type": "text",
+      "id": "intro",
+      "heading": "프로젝트 소개",
+      "body": "<p>이번 2023년 프로젝트는 춘천, 오산, 대전, 전주, 구미 등 전국 5개 권역, 총 25개소(권역당 5개소)에서 이루어졌으며, 계명대학교 학생들로 구성된 이음팀(강다운, 문소원, 문지현, 정재민, 황지은)과 매칭되어 구미공원의 일부를 정원으로 조성하였다.</p>\n<p>대상지는 쓰레기 매립지에서 도시 생활권 내 새로운 힐링ㆍ휴식 공간으로 조성된 곳이다. 구미 다온숲은 도시 바람길숲으로 외곽 산림의 깨끗하고 시원한 공기를 도심으로 가져다준다. 대상지 키워드는 “바람”으로서, 주제는 “바담정원 (바람을 담다, 바람을 닮다)”이다. 도시 바람길인 다온숲에 영감을 얻어 바람의 중의적 의미를 컨셉으로 삼았다.</p>\n<p>“바담정원” 과거 구포 쓰레기 매립지였던 부지가 구포동 주민들의 소망을 담아 다온숲으로 조성된 것을 고려하여 자연요소로서의 바람(wind)과 사람의 소망과 희망을 의미하는 바람(wish)으로 나누었다.</p>"
+    },
+    {
+      "type": "image",
+      "id": "photo-1",
+      "heading": "",
+      "src": "/images/projects/badam-garden/photo-1.jpg",
+      "alt": "바담정원 정원 사진 1",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "text",
+      "id": "more",
+      "heading": "",
+      "body": "<p>생태계에서 생물이 살아갈 수 있게 해주는 필수적인 요소이며 식물과 동물이 서로 교류하며 성숙해지게 해주는 양분이 된다.</p>\n<p>심리적 요소로 자신의 소망과 희망. 즉, 꿈과 목표를 통해 앞으로 나아가고 삶을 살아갈 수 있는 원동력이 된다. 우리는 바람이 있기 때문에 더 나은 미래를 바라보고 꿈꾼다.바람은 자연과 사람이 살아갈 때 꼭 필요한 요소라는 공통점이 있다. 바람이 머물고 지나가는 곳인 다온숲에 우리정원을 조성하여 구포동에 새 바람이 불기를 염원한다.</p>"
+    },
+    {
+      "type": "image",
+      "id": "photo-2",
+      "heading": "",
+      "src": "/images/projects/badam-garden/photo-2.jpg",
+      "alt": "바담정원 정원 사진 2",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "image",
+      "id": "photo-3",
+      "heading": "",
+      "src": "/images/projects/badam-garden/photo-3.jpg",
+      "alt": "바담정원 정원 사진 3",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "image",
+      "id": "photo-4",
+      "heading": "",
+      "src": "/images/projects/badam-garden/photo-4.jpg",
+      "alt": "바담정원 정원 사진 4",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "text",
+      "id": "credit",
+      "heading": "크레딧",
+      "body": "<p>클라이언트 한국수목원정원관리원 · 디자인 계명대 이음팀, 김수린(멘토) · 시공 계명대 이음팀</p><p>출처 채널그린 포트폴리오</p>"
+    }
+  ]
+}

@@ -11,14 +11,54 @@
 
 import type { ProjectData } from '@/components/projects/ProjectDetail';
 
-import naturalisticGarden from '@/data/projects/naturalistic-modern-house-garden.json';
-import rooftopKitchenGarden from '@/data/projects/rooftop-kitchen-garden-seongsu.json';
-import minimalCourtyard from '@/data/projects/minimal-courtyard-pocheon.json';
+import badamGarden from '@/data/projects/badam-garden.json';
+import beforeSunset from '@/data/projects/before-sunset.json';
+import birdsTerrace from '@/data/projects/birds-terrace.json';
+import jongnoHouseGarden from '@/data/projects/jongno-house-garden.json';
+import cafeInjungri from '@/data/projects/cafe-injungri.json';
+import challanawon from '@/data/projects/challanawon.json';
+import cheongchoGarden from '@/data/projects/cheongcho-garden.json';
+import cheonggyesanVillaTerrace from '@/data/projects/cheonggyesan-villa-terrace.json';
+import gyeongoewon from '@/data/projects/gyeongoewon.json';
+import haebangRouteGarden from '@/data/projects/haebang-route-garden.json';
+import homeCampingGarden from '@/data/projects/home-camping-garden.json';
+import jHouse from '@/data/projects/j-house.json';
+import jageunSomang from '@/data/projects/jageun-somang.json';
+import lhPajuGardenMaintenance from '@/data/projects/lh-paju-garden-maintenance.json';
+import lhPublicGarden from '@/data/projects/lh-public-garden.json';
+import movingGarden from '@/data/projects/moving-garden.json';
+import openWallLinkedLandscape from '@/data/projects/open-wall-linked-landscape.json';
+import osanChodang from '@/data/projects/osan-chodang.json';
+import pocheonWinterGarden from '@/data/projects/pocheon-winter-garden.json';
+import simyeonPunggyeong from '@/data/projects/simyeon-punggyeong.json';
+import sujungGarden from '@/data/projects/sujung-garden.json';
+import urikkotSoriwon from '@/data/projects/urikkot-soriwon.json';
+import vanHaveCafe from '@/data/projects/van-have-cafe.json';
 
 const ALL_PROJECTS = [
-  naturalisticGarden,
-  rooftopKitchenGarden,
-  minimalCourtyard,
+  badamGarden,
+  beforeSunset,
+  birdsTerrace,
+  jongnoHouseGarden,
+  cafeInjungri,
+  challanawon,
+  cheongchoGarden,
+  cheonggyesanVillaTerrace,
+  gyeongoewon,
+  haebangRouteGarden,
+  homeCampingGarden,
+  jHouse,
+  jageunSomang,
+  lhPajuGardenMaintenance,
+  lhPublicGarden,
+  movingGarden,
+  openWallLinkedLandscape,
+  osanChodang,
+  pocheonWinterGarden,
+  simyeonPunggyeong,
+  sujungGarden,
+  urikkotSoriwon,
+  vanHaveCafe,
 ] as unknown as ProjectData[];
 
 /** 발행일 최신순으로 정렬된 전체 프로젝트 목록 */

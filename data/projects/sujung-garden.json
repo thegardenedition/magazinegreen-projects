@@ -1,0 +1,100 @@
+{
+  "id": "sujung-garden",
+  "slug": "sujung-garden",
+  "meta": {
+    "title": "수중정원",
+    "subtitle": "태화강을 모티브로한 수중정원은 두 가지의 의미를 담고 있는 정원으로 2018년 울산 태화강에서 열린 정원박람회에서 동상을…",
+    "category": "오픈스페이스",
+    "location": "울산 태화강",
+    "lat": 35.5487,
+    "lng": 129.2912,
+    "locationNote": "태화강 국가정원 대표 위치로 표시합니다. 정원의 정확한 위치와 다를 수 있습니다.",
+    "region": "울산",
+    "pick": false,
+    "heroImage": "/images/projects/sujung-garden/hero.jpg",
+    "thumbnail": "/images/projects/sujung-garden/thumb.jpg",
+    "publishedAt": "2023-11-29",
+    "readingTime": 3,
+    "credit": {
+      "design": "김효성",
+      "photography": "김효성",
+      "editor": "채널그린"
+    },
+    "specs": [
+      {
+        "icon": "style",
+        "label": "분류",
+        "value": "오픈스페이스",
+        "unit": ""
+      },
+      {
+        "icon": "area",
+        "label": "대상지",
+        "value": "울산 태화강",
+        "unit": ""
+      },
+      {
+        "icon": "completed",
+        "label": "시공",
+        "value": "번암조경",
+        "unit": ""
+      },
+      {
+        "icon": "duration",
+        "label": "공개",
+        "value": "2023.11",
+        "unit": ""
+      }
+    ]
+  },
+  "navigation": {
+    "prev": {
+      "slug": "home-camping-garden",
+      "title": "매일매일 즐기는 홈-캠핑"
+    },
+    "next": {
+      "slug": "challanawon",
+      "title": "찰나원"
+    }
+  },
+  "contentBlocks": [
+    {
+      "type": "text",
+      "id": "intro",
+      "heading": "프로젝트 소개",
+      "body": "<p>태화강을 모티브로한 수중정원은 두 가지의 의미를 담고 있는 정원으로 2018년 울산 태화강에서 열린 정원박람회에서 동상을 수상했다.</p>\n<p>작품의 수중(水中)정원은 빛으로 생겨난 물고기 문양들이 정원 속에서 헤엄치는 물 속의 정원이고, 정원을 순환하는 무늬길을 걸으며 생활의 활기를 되찾게 되는 손 안(手中)의 정원이다. 또한, 시간의 변화에 달라지는 꽃과 무늬를 찾아보며 물에 비춰진 자연과 사람이 삶을 회상할 수 있도록 연출했다. 이러한 삶이 정원 속에 유동, 투명, 조형, 반영됐다. 감상, 휴식, 놀이가 담긴 ‘수중정원’은 박람회 기간 인기가 높았던 작품이다.</p>"
+    },
+    {
+      "type": "image",
+      "id": "photo-1",
+      "heading": "",
+      "src": "/images/projects/sujung-garden/photo-1.jpg",
+      "alt": "수중정원 정원 사진 1",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "text",
+      "id": "more",
+      "heading": "",
+      "body": "<p>물의 특성을 활용하여 공간과 시설물을 계획했다. 유동은 투시도법 원리로 동선과 식재패턴을 구성하였고, 투명은 속까지 비치는 플랜터와 앉음벽으로, 조형은 물결 패턴을 활용한 휴게시설로 표현했다. 마지막으로 반영은 풍경의 감상으로 통해 이뤄지도록 했다.</p>"
+    },
+    {
+      "type": "image",
+      "id": "photo-2",
+      "heading": "",
+      "src": "/images/projects/sujung-garden/photo-2.jpg",
+      "alt": "수중정원 정원 사진 2",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "text",
+      "id": "credit",
+      "heading": "크레딧",
+      "body": "<p>클라이언트 울산시 · 디자인 김효성 · 시공 번암조경 · 사진 김효성</p><p>출처 채널그린 포트폴리오</p>"
+    }
+  ]
+}

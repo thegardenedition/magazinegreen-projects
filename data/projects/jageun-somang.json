@@ -1,0 +1,120 @@
+{
+  "id": "jageun-somang",
+  "slug": "jageun-somang",
+  "meta": {
+    "title": "작은소망",
+    "subtitle": "우리 산길에서 볼 수 있는 다양한 미기후를 모티브로 하여 디자인하였으며, 제4회 서울식물원 식재설계 공모전으로 조성된 정원이다.",
+    "category": "오픈스페이스",
+    "location": "서울식물원",
+    "lat": 37.5723,
+    "lng": 126.8345,
+    "locationNote": "서울식물원 대표 위치로 표시합니다. 정원의 정확한 위치와 다를 수 있습니다.",
+    "region": "서울",
+    "pick": false,
+    "heroImage": "/images/projects/jageun-somang/hero.jpg",
+    "thumbnail": "/images/projects/jageun-somang/thumb.jpg",
+    "publishedAt": "2023-12-07",
+    "readingTime": 3,
+    "credit": {
+      "design": "변인환",
+      "photography": "변인환",
+      "editor": "채널그린"
+    },
+    "specs": [
+      {
+        "icon": "style",
+        "label": "분류",
+        "value": "오픈스페이스",
+        "unit": ""
+      },
+      {
+        "icon": "area",
+        "label": "대상지",
+        "value": "서울식물원",
+        "unit": ""
+      },
+      {
+        "icon": "completed",
+        "label": "시공",
+        "value": "변인환",
+        "unit": ""
+      },
+      {
+        "icon": "duration",
+        "label": "공개",
+        "value": "2023.12",
+        "unit": ""
+      }
+    ]
+  },
+  "navigation": {
+    "prev": {
+      "slug": "badam-garden",
+      "title": "바담정원"
+    },
+    "next": {
+      "slug": "pocheon-winter-garden",
+      "title": "포천 국립수목원 ‘겨울정원’"
+    }
+  },
+  "contentBlocks": [
+    {
+      "type": "text",
+      "id": "intro",
+      "heading": "프로젝트 소개",
+      "body": "<p>우리 산길에서 볼 수 있는 다양한 미기후를 모티브로 하여 디자인하였으며, 제4회 서울식물원 식재설계 공모전으로 조성된 정원이다.</p>\n<p>자연스러운 우리 산길의 느낌을 정원에 표현하려고 했다. 산에는 다양한 미기후가 존재하며, 미기후마다 환경이 다르듯이 각각의 생물들이 살아가고 있다.</p>"
+    },
+    {
+      "type": "image",
+      "id": "photo-1",
+      "heading": "",
+      "src": "/images/projects/jageun-somang/photo-1.jpg",
+      "alt": "작은소망 정원 사진 1",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "text",
+      "id": "more",
+      "heading": "",
+      "body": "<p>‘작은소망’은 이 작은 공간에서 나비나 벌 그리고 작은 손님들이 무탈하게 공존하기를 바라는 소망을 담은 정원이다. 암석들로 이루어진 경사진 곳과 경사로 인해 만들어진 작은건천, 그리고 나무가 있는 그늘정원으로 이루어져 있으며 계절이 바뀌면서 성숙해지는 정원에 장면을 상상하며 조성하였다.</p>\n<p>초봄부터 늦가을까지 야생화들이 무리지어 피어나는 장면을 볼 수 있는 정원이다.</p>"
+    },
+    {
+      "type": "image",
+      "id": "photo-2",
+      "heading": "",
+      "src": "/images/projects/jageun-somang/photo-2.jpg",
+      "alt": "작은소망 정원 사진 2",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "image",
+      "id": "photo-3",
+      "heading": "",
+      "src": "/images/projects/jageun-somang/photo-3.jpg",
+      "alt": "작은소망 정원 사진 3",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "image",
+      "id": "photo-4",
+      "heading": "",
+      "src": "/images/projects/jageun-somang/photo-4.jpg",
+      "alt": "작은소망 정원 사진 4",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "text",
+      "id": "credit",
+      "heading": "크레딧",
+      "body": "<p>클라이언트 서울식물원 · 디자인 변인환 · 시공 변인환 · 사진 변인환</p><p>출처 채널그린 포트폴리오</p>"
+    }
+  ]
+}

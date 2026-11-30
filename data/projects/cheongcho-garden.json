@@ -1,0 +1,113 @@
+{
+  "id": "cheongcho-garden",
+  "slug": "cheongcho-garden",
+  "meta": {
+    "title": "청초: 자세히, 오래 보아야 하는 정원",
+    "subtitle": "인간은 본능적으로 익숙하지 않고 낯선 것에 대해 늘 경계해왔다.",
+    "category": "오픈스페이스",
+    "location": "LH 가든쇼 작가정원",
+    "region": "",
+    "pick": false,
+    "heroImage": "/images/projects/cheongcho-garden/hero.jpg",
+    "thumbnail": "/images/projects/cheongcho-garden/thumb.jpg",
+    "publishedAt": "2023-11-24",
+    "readingTime": 3,
+    "credit": {
+      "design": "이주은",
+      "photography": "유청오",
+      "editor": "채널그린"
+    },
+    "specs": [
+      {
+        "icon": "style",
+        "label": "분류",
+        "value": "오픈스페이스",
+        "unit": ""
+      },
+      {
+        "icon": "area",
+        "label": "대상지",
+        "value": "LH 가든쇼 작가정원",
+        "unit": ""
+      },
+      {
+        "icon": "completed",
+        "label": "시공",
+        "value": "공간이오",
+        "unit": ""
+      },
+      {
+        "icon": "duration",
+        "label": "공개",
+        "value": "2023.11",
+        "unit": ""
+      }
+    ]
+  },
+  "navigation": {
+    "next": {
+      "slug": "haebang-route-garden",
+      "title": "해방루트, 행복으로 가는 정원"
+    }
+  },
+  "contentBlocks": [
+    {
+      "type": "text",
+      "id": "intro",
+      "heading": "프로젝트 소개",
+      "body": "<p>인간은 본능적으로 익숙하지 않고 낯선 것에 대해 늘 경계해왔다. 경계를 없애는 방법은 물리적으로 담이나 울타리를 없애는 것이 아니라, 잘 모르는 것에서 오는 심리적 불안을 없애는 것이다. 친숙해지면 경계는 사라진다.</p>\n<p>'청초: 자세히, 오래 보아야 하는 정원’은 한국의 이미지(한옥, 자연, 숲, 단아함, 수려함, 청초함)를 담고 있다. 한국 정서에 친숙해짐으로써, 한국에 대한 낯섦과 어색함은 사라지고 한국과 세계와의 경계도 허물어진다.</p>"
+    },
+    {
+      "type": "image",
+      "id": "photo-1",
+      "heading": "",
+      "src": "/images/projects/cheongcho-garden/photo-1.jpg",
+      "alt": "청초: 자세히, 오래 보아야 하는 정원 정원 사진 1",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "text",
+      "id": "more",
+      "heading": "",
+      "body": "<p>이 정원은 2개의 면이 담으로, 2개의 면이 현대식 정자로 둘러싸여 있는 직사각 형태의 정원이다. 가운데 마당에는 담벼락을 배경으로 한국의 산속 자연을 재연한 화단이 놓여 있고, 그 화단과 정자 사이에 하얀 사고석 포장이 놓인 보행동선이 둘러있다. 정자는 기와도 없고 서까래도 없는 매우 간결한 형태의 툇마루로, 기존 한옥이 가진 나무의 느낌을 좀 더 극대화하는 구조물로 새롭게 디자인했다. 하지만 정자를 풍경틀(프레임)로 삼아 경치를 즐기던 선조들의 정서는 고스란히 담았다. 밖에서 들여다보는 정원은 정자의 프레임을 통해 새로운 경관을 선사한다.</p>"
+    },
+    {
+      "type": "image",
+      "id": "photo-2",
+      "heading": "",
+      "src": "/images/projects/cheongcho-garden/photo-2.jpg",
+      "alt": "청초: 자세히, 오래 보아야 하는 정원 정원 사진 2",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "image",
+      "id": "photo-3",
+      "heading": "",
+      "src": "/images/projects/cheongcho-garden/photo-3.jpg",
+      "alt": "청초: 자세히, 오래 보아야 하는 정원 정원 사진 3",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "image",
+      "id": "photo-4",
+      "heading": "",
+      "src": "/images/projects/cheongcho-garden/photo-4.jpg",
+      "alt": "청초: 자세히, 오래 보아야 하는 정원 정원 사진 4",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "text",
+      "id": "credit",
+      "heading": "크레딧",
+      "body": "<p>클라이언트 LH · 디자인 이주은 · 시공 공간이오 · 사진 유청오</p><p>출처 채널그린 포트폴리오</p>"
+    }
+  ]
+}

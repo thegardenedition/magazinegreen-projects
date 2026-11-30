@@ -1,0 +1,97 @@
+{
+  "id": "haebang-route-garden",
+  "slug": "haebang-route-garden",
+  "meta": {
+    "title": "해방루트, 행복으로 가는 정원",
+    "subtitle": "공간을 만들고 가꾸어 가는 주민들의 경험도 함께 자란다.",
+    "category": "오픈스페이스",
+    "location": "서울 용산구 해방촌",
+    "region": "서울",
+    "pick": false,
+    "heroImage": "/images/projects/haebang-route-garden/hero.jpg",
+    "thumbnail": "/images/projects/haebang-route-garden/thumb.jpg",
+    "publishedAt": "2023-11-14",
+    "readingTime": 3,
+    "credit": {
+      "design": "김명윤",
+      "photography": "유청오",
+      "editor": "채널그린"
+    },
+    "specs": [
+      {
+        "icon": "style",
+        "label": "분류",
+        "value": "오픈스페이스",
+        "unit": ""
+      },
+      {
+        "icon": "area",
+        "label": "대상지",
+        "value": "서울 용산구 해방촌",
+        "unit": ""
+      },
+      {
+        "icon": "completed",
+        "label": "시공",
+        "value": "보타니컬스튜디오 삼",
+        "unit": ""
+      },
+      {
+        "icon": "duration",
+        "label": "공개",
+        "value": "2023.11",
+        "unit": ""
+      }
+    ]
+  },
+  "navigation": {
+    "prev": {
+      "slug": "cheongcho-garden",
+      "title": "청초: 자세히, 오래 보아야 하는 정원"
+    },
+    "next": {
+      "slug": "open-wall-linked-landscape",
+      "title": "Open Wall : Linked Landscape"
+    }
+  },
+  "contentBlocks": [
+    {
+      "type": "text",
+      "id": "intro",
+      "heading": "프로젝트 소개",
+      "body": "<p>공간을 만들고 가꾸어 가는 주민들의 경험도 함께 자란다.</p>\n<p>주민들이 ‘해방루트, 행복으로 가는 정원’을 가꾸는 동네 정원사가 되어 자연스럽게 정원 문화가 해방촌에 뿌리내리는 모습을 상상했다. 이를 위해 지속가능한 정원에 대해 학습할 수 있는 교육 공간, 정원 관리 공간 등을 구상했다. 해방촌에서 만들어진 정원 문화가 다른 동네로 뿌리 뻗을 수 있는 영양분이 되기를 바란다.</p>"
+    },
+    {
+      "type": "image",
+      "id": "photo-1",
+      "heading": "",
+      "src": "/images/projects/haebang-route-garden/photo-1.jpg",
+      "alt": "해방루트, 행복으로 가는 정원 정원 사진 1",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "text",
+      "id": "more",
+      "heading": "",
+      "body": "<p>용산2가동은 오래 거주한 주민에서부터 새롭게 기회를 찾아온 주민들까지 세대 다양성이 커지고 있는 곳이다. 다양성이 커지면서 새로운 문화가 만들어지고 있다. 대상지는 경사가 급하며 폐기물로 가득 찼고 선점한 주민이 주차 공간 및 화단으로 이용하고 있는 곳으로, 방치가 지속된다면 갈등을 일으킬 수 있는 공간이었다. 이러한 공간에 새로운 뿌리가 내려와 정원을 만든다. 해방루트 정원에서 새로운 정원문화가 만들어진다.</p>\n<p>지속가능한 동네정원이 되려면 공간 안에서 쉬어가고 감상하는 행동이 아니라 정원문화가 지속되는 공간이 되어야 한다. 전문가 교육을 받은 동네정원사들이 정원을 가꾸고 싶어하는 주민들을 교육하여 새로운 동네정원사들을 키워내고 그 동네정원사들이 동네정원 관리를 하며 계획적인 보식이 이루어져야 한다. 이런 순환이 새로운 정원 콘텐츠를 만들고 지속가능하게 하는 동네 수익을 가져올 것이다.</p>"
+    },
+    {
+      "type": "image",
+      "id": "photo-2",
+      "heading": "",
+      "src": "/images/projects/haebang-route-garden/photo-2.jpg",
+      "alt": "해방루트, 행복으로 가는 정원 정원 사진 2",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "text",
+      "id": "credit",
+      "heading": "크레딧",
+      "body": "<p>클라이언트 서울시 · 디자인 김명윤 · 시공 보타니컬스튜디오 삼 · 사진 유청오</p><p>출처 채널그린 포트폴리오</p>"
+    }
+  ]
+}

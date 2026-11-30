@@ -1,0 +1,117 @@
+{
+  "id": "osan-chodang",
+  "slug": "osan-chodang",
+  "meta": {
+    "title": "오산초당",
+    "subtitle": "다산초당을 만난 것은 고객의 마음을 이해하고자 정원주의 고향인 강진으로 갔을 때다.",
+    "category": "오픈스페이스",
+    "location": "경기 오산",
+    "region": "경기",
+    "pick": false,
+    "heroImage": "/images/projects/osan-chodang/hero.jpg",
+    "thumbnail": "/images/projects/osan-chodang/thumb.jpg",
+    "publishedAt": "2023-11-15",
+    "readingTime": 3,
+    "credit": {
+      "design": "김명윤, 유창현",
+      "photography": "유청오",
+      "editor": "채널그린"
+    },
+    "specs": [
+      {
+        "icon": "style",
+        "label": "분류",
+        "value": "오픈스페이스",
+        "unit": ""
+      },
+      {
+        "icon": "area",
+        "label": "대상지",
+        "value": "경기 오산",
+        "unit": ""
+      },
+      {
+        "icon": "completed",
+        "label": "시공",
+        "value": "설악조경",
+        "unit": ""
+      },
+      {
+        "icon": "duration",
+        "label": "공개",
+        "value": "2023.11",
+        "unit": ""
+      }
+    ]
+  },
+  "navigation": {
+    "prev": {
+      "slug": "before-sunset",
+      "title": "Before Sunset"
+    },
+    "next": {
+      "slug": "urikkot-soriwon",
+      "title": "우리‘꽃’ 소리원"
+    }
+  },
+  "contentBlocks": [
+    {
+      "type": "text",
+      "id": "intro",
+      "heading": "프로젝트 소개",
+      "body": "<p>다산초당을 만난 것은 고객의 마음을 이해하고자 정원주의 고향인 강진으로 갔을 때다. 강진의 자연경관과 식물을 찾던 중 다산초당에 이르렀다. 다산초당으로 가는 길, 오랜 시간 그곳에 있던 나무의 뿌리들이 길 위로 펼쳐져 있었다. 뿌리들을 밟고 다산초당에 올라섰을 때, 식물들이 나를 감싸주고 있는 느낌이 들었다. 숲이 나를 감싸고 고생했다며 위로하는 느낌. 이것이 오산초당 디자인의 모티프가 된다.</p>\n<p>기존 지형은 경사가 있는 구릉지였다. 이 지형에 대한 기억을 가지고 우리는 식물들에게 여러 가지 인내의 조건들을 제시하기 위해 산벽정원과 서저울을 도입했다. 식물들은 척박한 땅, 돌 틈, 물속과 주변, 그늘진 곳 등에서 인내의 시간을 보내고 있다. 이러한 조건들을 도입하여 다양한 상황 속에서 식물들이 인내하고 있음을 보여주고자 했으며, 인내의 시간들이 어떻게 흘러가는지를 표현하고자 했다. 인내의 시간을 보내고 결실을 맺는 중인 식물들, 인내의 시간을 보내는 식물들, 인내의 과정을 도와주는 식물들. 이들을 도입하여 각 식물들이 저마다 인내하고 있는 형태를 나타내고자 했다.</p>\n<p>오산초당은 인내의 과정을 겪어온 사람들에게 위로가 되는 공간이다. 너와집에서 아이디어를 얻어 전통한옥 방식의 구조를 만들었고, 마루는 우물마루로 형태를 도입했다. 목재는 소나무를 활용하여 H2.5×W1.2×L1.8 크기의 쉼터를 조성 했다. 서저울은 폭 60cm, 길이 9m로 낮게 흐르도록 만든 개울물의 이름이 다. 식물과 사람에게 개울물의 소리와 촉촉함을 느끼게 해주는 공간으로 만들어졌다.</p>"
+    },
+    {
+      "type": "image",
+      "id": "photo-1",
+      "heading": "",
+      "src": "/images/projects/osan-chodang/photo-1.jpg",
+      "alt": "오산초당 정원 사진 1",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "text",
+      "id": "more",
+      "heading": "",
+      "body": "<p>산벽정원은 높은 산석벽 틈에서 식물의 힘과 어울림을 느끼는 공간이다. 제일 높은 산석벽은 3m이며 파주 납작석으로 산벽을 쌓아 올렸다. 터 파기 후 첫 단을 놓고 뒷 돌을 놓아 세트앵커로 돌을 고정했다. 기초 콘크리트를 치고 쇄석과 흙으로 뒤채움을 했다. 돌 틈에 교관목과 초화를 혼합식재하여 새로운 경관을 보여준다. 산벽정원 의 활용 아이디어를 제공하는 모델로서의 의미도 있다.</p>\n<p>서저울을 건너며 감상에 들어가는 곳은 ‘인내의 길’로 명명했다. ‘날아라 돌멩이’는 자연물인 돌멩이에도 사람의 마음을 주는 의미를 담아서 상징적인 조형물로 계획했다. 더 이상 구르지만 말고 새처럼 날아보는 기회를 가져보라는 마음을 담았다. ‘인내의 뿌리’는 얼기설기 뻗은 나무뿌리가 인내의 시간을 보여주는 공간이다. 지상부는 말라 죽고 뿌리는 살아 있는 나무를 찾아 시공했다. 죽은 부분 또한 조형적인 점경물로 사용하여 공간을 만들었다.</p>"
+    },
+    {
+      "type": "image",
+      "id": "photo-2",
+      "heading": "",
+      "src": "/images/projects/osan-chodang/photo-2.jpg",
+      "alt": "오산초당 정원 사진 2",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "image",
+      "id": "photo-3",
+      "heading": "",
+      "src": "/images/projects/osan-chodang/photo-3.jpg",
+      "alt": "오산초당 정원 사진 3",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "image",
+      "id": "photo-4",
+      "heading": "",
+      "src": "/images/projects/osan-chodang/photo-4.jpg",
+      "alt": "오산초당 정원 사진 4",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "text",
+      "id": "credit",
+      "heading": "크레딧",
+      "body": "<p>클라이언트 경기도 · 디자인 김명윤, 유창현 · 시공 설악조경 · 사진 유청오</p><p>출처 채널그린 포트폴리오</p>"
+    }
+  ]
+}

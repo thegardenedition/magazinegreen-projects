@@ -6,3 +6,7 @@ out
 *.log
 tsconfig.tsbuildinfo
 _workspace
+
+# 공개 저장소에 올리지 않는 내부 보관 자료
+data/projects-source/
+data/projects/_좌표-출처.md

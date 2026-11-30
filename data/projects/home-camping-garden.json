@@ -1,0 +1,97 @@
+{
+  "id": "home-camping-garden",
+  "slug": "home-camping-garden",
+  "meta": {
+    "title": "매일매일 즐기는 홈-캠핑",
+    "subtitle": "“저희는 캠핑을 좋아하는데 멀리 여행을 가기는 좀 부담스럽더라구요.",
+    "category": "오픈스페이스",
+    "location": "서울국제정원박람회",
+    "region": "서울",
+    "pick": false,
+    "heroImage": "/images/projects/home-camping-garden/hero.jpg",
+    "thumbnail": "/images/projects/home-camping-garden/thumb.jpg",
+    "publishedAt": "2023-11-25",
+    "readingTime": 3,
+    "credit": {
+      "design": "김명윤",
+      "photography": "유청오",
+      "editor": "채널그린"
+    },
+    "specs": [
+      {
+        "icon": "style",
+        "label": "분류",
+        "value": "오픈스페이스",
+        "unit": ""
+      },
+      {
+        "icon": "area",
+        "label": "대상지",
+        "value": "서울국제정원박람회",
+        "unit": ""
+      },
+      {
+        "icon": "completed",
+        "label": "시공",
+        "value": "마이조경",
+        "unit": ""
+      },
+      {
+        "icon": "duration",
+        "label": "공개",
+        "value": "2023.11",
+        "unit": ""
+      }
+    ]
+  },
+  "navigation": {
+    "prev": {
+      "slug": "cafe-injungri",
+      "title": "카페인중리"
+    },
+    "next": {
+      "slug": "sujung-garden",
+      "title": "수중정원"
+    }
+  },
+  "contentBlocks": [
+    {
+      "type": "text",
+      "id": "intro",
+      "heading": "프로젝트 소개",
+      "body": "<p>“저희는 캠핑을 좋아하는데 멀리 여행을 가기는 좀 부담스럽더라구요. 집에서도 간단하게 캠핑 기분을 즐길 수 있으면 좋겠어요. 직접 유기농 채소도 키우면서 부부끼리 오붓하게 여가시간을 보내고 싶은데, 경사진 우리집에도 정원을 만들 수 있을까요?”</p>\n<p>정원이 일상과 가까워지며, 관련 산업도 성장하고 있다. 정원에 적용할 수 있는 시설과 용품의 종류도 많아지고 있다. 2020 서울국제정원박람회에서는 정원산업 전시의 일환으로 관련 기성제품을 활용한 모델정원을 기획했고, 이에 정원의 디자인과 시공을 맡게 됐다.</p>\n<p>직접 정원시설을 제작하지 않더라도, 저마다 다른 취향에 꼭맞는 기성품들도 어렵지 않게 찾을 수 있기 때문에 다양한 제품군을 쓰임에 맞게 디자인에 반영시켰다. 가상의 모델로는 '전원생활을 즐기는 50대 부부'의 정원으로 정했다. 캠핑을 좋아하는 이 부부는 집에서도 캠핑 기분을 느낄 수 있고, 부부가 함께 오붓하게 텃밭을 가꾸고 싶다는 요청사항을 상정했다.</p>\n<p>- 친환경적으로 식물을 직접 키우고, 수확하자마자 바로 요리하는 키친가든</p>\n<p>- 집 앞의 프라이빗한 공간에서 여행 기분을 즐기는 캠핑가든</p>"
+    },
+    {
+      "type": "image",
+      "id": "photo-1",
+      "heading": "",
+      "src": "/images/projects/home-camping-garden/photo-1.jpg",
+      "alt": "매일매일 즐기는 홈-캠핑 정원 사진 1",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "text",
+      "id": "more",
+      "heading": "",
+      "body": "<p>- 중간에 단차를 놓아 키친가든과 캠핑가든을 구분하고, 경사면에도 쉽게 꾸밀 수 있는 정원 조성</p>\n<p>- 수도 및 관수, 정원 정리함, 작업대(테이블 또는 싱크대)</p>\n<p>- 편안한 분위기를 위한 차폐, 숲 분위기의 식재 구성</p>\n<p>- 목재, 철, 돌, 다층식재, 군식, 삼점배치 등</p>"
+    },
+    {
+      "type": "image",
+      "id": "photo-2",
+      "heading": "",
+      "src": "/images/projects/home-camping-garden/photo-2.jpg",
+      "alt": "매일매일 즐기는 홈-캠핑 정원 사진 2",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "text",
+      "id": "credit",
+      "heading": "크레딧",
+      "body": "<p>클라이언트 서울시 · 디자인 김명윤 · 시공 마이조경 · 사진 유청오</p><p>출처 채널그린 포트폴리오</p>"
+    }
+  ]
+}
