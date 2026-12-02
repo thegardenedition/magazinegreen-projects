@@ -1,0 +1,117 @@
+{
+  "id": "j-house",
+  "slug": "j-house",
+  "meta": {
+    "title": "J HOUSE",
+    "subtitle": "집에서 오래 머무는 클라이언트의 니즈를 통해 풍성한 자연과 계절감 느껴지는 수종을 식재하고, 거실 및 주방의 창을 통해 바…",
+    "category": "주택정원",
+    "location": "개인 주택",
+    "region": "",
+    "pick": false,
+    "heroImage": "/images/projects/j-house/hero.jpg",
+    "thumbnail": "/images/projects/j-house/thumb.jpg",
+    "publishedAt": "2023-12-06",
+    "readingTime": 3,
+    "credit": {
+      "design": "오태현",
+      "photography": "우승민",
+      "editor": "채널그린"
+    },
+    "specs": [
+      {
+        "icon": "style",
+        "label": "분류",
+        "value": "주택정원",
+        "unit": ""
+      },
+      {
+        "icon": "area",
+        "label": "대상지",
+        "value": "개인 주택",
+        "unit": ""
+      },
+      {
+        "icon": "completed",
+        "label": "시공",
+        "value": "공간이오",
+        "unit": ""
+      },
+      {
+        "icon": "duration",
+        "label": "공개",
+        "value": "2023.12",
+        "unit": ""
+      }
+    ]
+  },
+  "navigation": {
+    "prev": {
+      "slug": "moving-garden",
+      "title": "움직이는 정원"
+    },
+    "next": {
+      "slug": "lh-public-garden",
+      "title": "LH공공정원"
+    }
+  },
+  "contentBlocks": [
+    {
+      "type": "text",
+      "id": "intro",
+      "heading": "프로젝트 소개",
+      "body": "<p>집에서 오래 머무는 클라이언트의 니즈를 통해 풍성한 자연과 계절감 느껴지는 수종을 식재하고, 거실 및 주방의 창을 통해 바라보는 정원 조성하였다.</p>"
+    },
+    {
+      "type": "image",
+      "id": "photo-1",
+      "heading": "",
+      "src": "/images/projects/j-house/photo-1.jpg",
+      "alt": "J HOUSE 정원 사진 1",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "text",
+      "id": "more",
+      "heading": "",
+      "body": "<p>주방의 창을 통해 보이는 플랜팅은 처음 집에 들어왔을 때 처음 보이는 곳이기도 하고 요리를 좋아하는 클라이언트에게 일상의 소소한 즐거움을 선사한다. 테라스라는 특성상 식재기반조성에 과 자연스러운 느낌을 주기 위해 자연석 및 화산석 멀칭을 하였다.</p>"
+    },
+    {
+      "type": "image",
+      "id": "photo-2",
+      "heading": "",
+      "src": "/images/projects/j-house/photo-2.jpg",
+      "alt": "J HOUSE 정원 사진 2",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "image",
+      "id": "photo-3",
+      "heading": "",
+      "src": "/images/projects/j-house/photo-3.jpg",
+      "alt": "J HOUSE 정원 사진 3",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "image",
+      "id": "photo-4",
+      "heading": "",
+      "src": "/images/projects/j-house/photo-4.jpg",
+      "alt": "J HOUSE 정원 사진 4",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "text",
+      "id": "credit",
+      "heading": "크레딧",
+      "body": "<p>클라이언트 개인 · 디자인 오태현 · 시공 공간이오 · 사진 우승민</p><p>출처 채널그린 포트폴리오</p>"
+    }
+  ]
+}

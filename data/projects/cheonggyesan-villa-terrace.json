@@ -1,0 +1,117 @@
+{
+  "id": "cheonggyesan-villa-terrace",
+  "slug": "cheonggyesan-villa-terrace",
+  "meta": {
+    "title": "청계산빌라 테라스 가든 리뉴얼",
+    "subtitle": "'청계산빌라 테라스 가든'은 기존의 플랜터와 화분을 리모델링하여 새롭게 연출한 프로젝트입니다.",
+    "category": "옥상정원",
+    "location": "개인 빌라 테라스",
+    "region": "",
+    "pick": false,
+    "heroImage": "/images/projects/cheonggyesan-villa-terrace/hero.jpg",
+    "thumbnail": "/images/projects/cheonggyesan-villa-terrace/thumb.jpg",
+    "publishedAt": "2024-08-19",
+    "readingTime": 3,
+    "credit": {
+      "design": "변인환",
+      "photography": "변인환",
+      "editor": "채널그린"
+    },
+    "specs": [
+      {
+        "icon": "style",
+        "label": "분류",
+        "value": "옥상정원",
+        "unit": ""
+      },
+      {
+        "icon": "area",
+        "label": "대상지",
+        "value": "개인 빌라 테라스",
+        "unit": ""
+      },
+      {
+        "icon": "completed",
+        "label": "시공",
+        "value": "스튜디오 오아크",
+        "unit": ""
+      },
+      {
+        "icon": "duration",
+        "label": "공개",
+        "value": "2024.08",
+        "unit": ""
+      }
+    ]
+  },
+  "navigation": {
+    "prev": {
+      "slug": "birds-terrace",
+      "title": "새들이 찾아오는 테라스"
+    },
+    "next": {
+      "slug": "jongno-house-garden",
+      "title": "종로 단독주택 정원"
+    }
+  },
+  "contentBlocks": [
+    {
+      "type": "text",
+      "id": "intro",
+      "heading": "프로젝트 소개",
+      "body": "<p>'청계산빌라 테라스 가든'은 기존의 플랜터와 화분을 리모델링하여 새롭게 연출한 프로젝트입니다.</p>\n<p>이 정원은 부엌과 거실의 큰 창을 통해 바라볼 수 있는 긴 테라스 공간에 조성되었습니다. 기존에 식재되어 있던 식물들을 정리하고, 새로운 연출을 통해 가족 모두가 오랜 시간 동안 즐길 수 있는 정원을 만드는 것이 이번 프로젝트의 주요 목표였습니다.</p>"
+    },
+    {
+      "type": "image",
+      "id": "photo-1",
+      "heading": "",
+      "src": "/images/projects/cheonggyesan-villa-terrace/photo-1.jpg",
+      "alt": "청계산빌라 테라스 가든 리뉴얼 정원 사진 1",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "text",
+      "id": "more",
+      "heading": "",
+      "body": "<p>테라스에는 적절한 위치에 이미 설치된 플랜터가 있어 이를 최대한 활용하였습니다. 대상지는 주변에 여러 빌라들이 있어 프라이버시 확보가 어려운 조건이었지만, 식물을 활용하여 가족들이 편안하게 느낄 수 있는 공간감을 제공하는 데 중점을 두어 디자인하였습니다. 식재 디자인은 각 플랜터에 개별적으로 식물이 심겨진 것이 아니라, 전체 공간이 하나로   자연스럽게 어우러지도록 수종을 신중히 선택하여 연출하였습니다. 또한, 화분을 활용하여 플랜터의 부족한 부분을 보완하였습니다.</p>\n<p>무엇보다도 정원주가 비교적 쉽게 관리할 수 있으며, 가족 모두가 테라스에서 자연의 변화를 즐길 수 있는 공간으로 재조성하였습니다.</p>"
+    },
+    {
+      "type": "image",
+      "id": "photo-2",
+      "heading": "",
+      "src": "/images/projects/cheonggyesan-villa-terrace/photo-2.jpg",
+      "alt": "청계산빌라 테라스 가든 리뉴얼 정원 사진 2",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "image",
+      "id": "photo-3",
+      "heading": "",
+      "src": "/images/projects/cheonggyesan-villa-terrace/photo-3.jpg",
+      "alt": "청계산빌라 테라스 가든 리뉴얼 정원 사진 3",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "image",
+      "id": "photo-4",
+      "heading": "",
+      "src": "/images/projects/cheonggyesan-villa-terrace/photo-4.jpg",
+      "alt": "청계산빌라 테라스 가든 리뉴얼 정원 사진 4",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "text",
+      "id": "credit",
+      "heading": "크레딧",
+      "body": "<p>클라이언트 개인 · 디자인 변인환 · 시공 스튜디오 오아크 · 사진 변인환</p><p>출처 채널그린 포트폴리오</p>"
+    }
+  ]
+}

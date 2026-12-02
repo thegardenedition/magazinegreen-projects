@@ -124,7 +124,7 @@ export default function ProjectCard({
       <div className="pointer-events-none absolute inset-x-0 top-0 aspect-[4/3] overflow-hidden">
         <div className="pointer-events-auto absolute inset-x-0 bottom-0 hidden bg-white/[0.97] transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-focus-within:translate-y-0 group-hover:translate-y-0 [@media(hover:hover)_and_(pointer:fine)]:flex [@media(hover:hover)_and_(pointer:fine)]:translate-y-[101%]">
           {hasCoords && (
-            <a href={buildMapLink(lat, lng, 'list')} className={actionBase} aria-label={`${project.meta.title} 지도에서 보기`}>
+            <a href={buildMapLink({ ...project.meta, slug: project.slug, lat, lng }, 'list')} className={actionBase} aria-label={`${project.meta.title} 지도에서 보기`}>
               <MapPinIcon />
               지도에서 보기
             </a>
@@ -159,7 +159,7 @@ export default function ProjectCard({
         </button>
         {hasCoords && (
           <a
-            href={buildMapLink(lat, lng, 'list')}
+            href={buildMapLink({ ...project.meta, slug: project.slug, lat, lng }, 'list')}
             aria-label={`${project.meta.title} 지도에서 보기`}
             className="pointer-events-auto absolute right-0 top-full mt-[5px] flex h-11 items-center gap-1 text-[13px] font-semibold text-brand-green underline decoration-brand-green/30 underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand-green"
           >

@@ -1,0 +1,107 @@
+{
+  "id": "open-wall-linked-landscape",
+  "slug": "open-wall-linked-landscape",
+  "meta": {
+    "title": "Open Wall : Linked Landscape",
+    "subtitle": "각기 다른 대상 사이에는 경계가 있다.",
+    "category": "오픈스페이스",
+    "location": "경기 평택",
+    "region": "경기",
+    "pick": false,
+    "heroImage": "/images/projects/open-wall-linked-landscape/hero.jpg",
+    "thumbnail": "/images/projects/open-wall-linked-landscape/thumb.jpg",
+    "publishedAt": "2023-11-14",
+    "readingTime": 3,
+    "credit": {
+      "design": "오태현",
+      "photography": "유청오",
+      "editor": "채널그린"
+    },
+    "specs": [
+      {
+        "icon": "style",
+        "label": "분류",
+        "value": "오픈스페이스",
+        "unit": ""
+      },
+      {
+        "icon": "area",
+        "label": "대상지",
+        "value": "경기 평택",
+        "unit": ""
+      },
+      {
+        "icon": "completed",
+        "label": "시공",
+        "value": "공간이오",
+        "unit": ""
+      },
+      {
+        "icon": "duration",
+        "label": "공개",
+        "value": "2023.11",
+        "unit": ""
+      }
+    ]
+  },
+  "navigation": {
+    "prev": {
+      "slug": "haebang-route-garden",
+      "title": "해방루트, 행복으로 가는 정원"
+    },
+    "next": {
+      "slug": "gyeongoewon",
+      "title": "경외원"
+    }
+  },
+  "contentBlocks": [
+    {
+      "type": "text",
+      "id": "intro",
+      "heading": "프로젝트 소개",
+      "body": "<p>각기 다른 대상 사이에는 경계가 있다. 벽으로 가로막은 것 같은 경계의 단절은 이질감을 주며, 서로를 배척하는 요인으로 작용한다.</p>\n<p>이 정원은 평택의 자연 경관인 들판을 상징화해 정원의 바탕으로 삼고, 그 위에 경계 너머의 풍경을 볼 수 있는 시각적 열린 벽을 조성하였다. 대상의 경계를 모호하게 만드는 열린 벽을 통해 공간의 ‘경계’를 흐리고 경관적 일체감을 형성하여 통합된 공간을 보여주고자 했다.</p>"
+    },
+    {
+      "type": "image",
+      "id": "photo-1",
+      "heading": "",
+      "src": "/images/projects/open-wall-linked-landscape/photo-1.jpg",
+      "alt": "Open Wall : Linked Landscape 정원 사진 1",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "text",
+      "id": "more",
+      "heading": "",
+      "body": "<p>이 정원의 아름다움은 시간의 흐름에 따라 변화되는 경관을 감상하고, 열린 벽 너머 투영된 풍경을 통해 경관의 깊이감을 느낄 수 있다는 점이다. 가벽을 통해 분리돼 각기 다른 특색을 지닌 공간에서 자연의 아름다움을 바라보며 여유를 즐길 수 있다.</p>\n<p>전체적인 식재는 사계절을 고려한 계획으로 계절감을 느낄 수 있도록 했다. 봄은 산수유와 철쭉류, 여름은 황매화와 수국류, 가을엔 단풍나무와 억새류, 겨울에는 붉은 수피의 흰말채와 사초류를 감상할 수 있어서 계절의 변화와 시기별 아름다움을 느낄 수 있다. 가장 핵심이 되는 나무는 단풍나무이다. 수형이 자연스러운 점 때문에 선정했다.</p>"
+    },
+    {
+      "type": "image",
+      "id": "photo-2",
+      "heading": "",
+      "src": "/images/projects/open-wall-linked-landscape/photo-2.jpg",
+      "alt": "Open Wall : Linked Landscape 정원 사진 2",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "image",
+      "id": "photo-3",
+      "heading": "",
+      "src": "/images/projects/open-wall-linked-landscape/photo-3.jpg",
+      "alt": "Open Wall : Linked Landscape 정원 사진 3",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "text",
+      "id": "credit",
+      "heading": "크레딧",
+      "body": "<p>클라이언트 LH · 디자인 오태현 · 시공 공간이오 · 사진 유청오</p><p>출처 채널그린 포트폴리오</p>"
+    }
+  ]
+}

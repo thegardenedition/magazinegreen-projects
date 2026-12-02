@@ -1,0 +1,107 @@
+{
+  "id": "birds-terrace",
+  "slug": "birds-terrace",
+  "meta": {
+    "title": "새들이 찾아오는 테라스",
+    "subtitle": "계절마다 자연스럽게 변화하는 경관과 함께 새들과 교감할 수 있는 테라스 정원",
+    "category": "옥상정원",
+    "location": "개인 테라스",
+    "region": "",
+    "pick": false,
+    "heroImage": "/images/projects/birds-terrace/hero.jpg",
+    "thumbnail": "/images/projects/birds-terrace/thumb.jpg",
+    "publishedAt": "2024-08-14",
+    "readingTime": 3,
+    "credit": {
+      "design": "변인환",
+      "photography": "변인환",
+      "editor": "채널그린"
+    },
+    "specs": [
+      {
+        "icon": "style",
+        "label": "분류",
+        "value": "옥상정원",
+        "unit": ""
+      },
+      {
+        "icon": "area",
+        "label": "대상지",
+        "value": "개인 테라스",
+        "unit": ""
+      },
+      {
+        "icon": "completed",
+        "label": "시공",
+        "value": "스튜디오 오아크",
+        "unit": ""
+      },
+      {
+        "icon": "duration",
+        "label": "공개",
+        "value": "2024.08",
+        "unit": ""
+      }
+    ]
+  },
+  "navigation": {
+    "prev": {
+      "slug": "van-have-cafe",
+      "title": "반헤이브 카페 조경"
+    },
+    "next": {
+      "slug": "cheonggyesan-villa-terrace",
+      "title": "청계산빌라 테라스 가든 리뉴얼"
+    }
+  },
+  "contentBlocks": [
+    {
+      "type": "text",
+      "id": "intro",
+      "heading": "프로젝트 소개",
+      "body": "<p>계절마다 자연스럽게 변화하는 경관과 함께 새들과 교감할 수 있는 테라스 정원</p>\n<p>정원의 클라이언트는 산에서 볼 수 있는 자연스러운 경관과 계절마다 변화를 충분히 느끼며 쉴 수 있는 공간을 원하셨다. 특별한 점은 새들이 테라스에 찾아와 같이 교감하고 싶어하셨고, 그런 부분을 식재에 반영하였다. 실제로 정원이 어느 정도 조성된 후 작은 새들이 정원을 찾아오기 시작했다.</p>"
+    },
+    {
+      "type": "image",
+      "id": "photo-1",
+      "heading": "",
+      "src": "/images/projects/birds-terrace/photo-1.jpg",
+      "alt": "새들이 찾아오는 테라스 정원 사진 1",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "text",
+      "id": "more",
+      "heading": "",
+      "body": "<p>전면에 긴 변의 플랜터는 낮은 토심을 보완해주지만 식물이 심겼을 때 외부와 공간을 구분해줘서 편안함을 준다. 테라스 입구쪽과 중간벽에 플랜터를 두어 테라스를 거실에서 바라볼 때와 머무를 때 좁은 공간을 깊고 넓어 보이게 해준다. 포장은 플랜터와 비슷한 톤에 페데스탈로 시공하였으며, 아파트 밖에서도 하나의 작은 숲처럼 보이는 조화로운 경관으로 연출하였다.</p>\n<p>테라스는 동남향이며 오후 2시 이후에는 직광이 들어오지 않는 조건을 가지고 있다. 여름철 뜨거운 직광을 피할 수 있어 식물의 종류를 다양하게 사용할 수 있는 좋은 조건이다. 식재한 식물의 종류는 32종 그 중에 30종은 자생식물로 쉽게 관리할 수 있는 종들로 식재하였다. 다양한 야생화들은 변해가는 계절과 함께 정원을 관상하는 즐거움을 준다.</p>"
+    },
+    {
+      "type": "image",
+      "id": "photo-2",
+      "heading": "",
+      "src": "/images/projects/birds-terrace/photo-2.jpg",
+      "alt": "새들이 찾아오는 테라스 정원 사진 2",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "image",
+      "id": "photo-3",
+      "heading": "",
+      "src": "/images/projects/birds-terrace/photo-3.jpg",
+      "alt": "새들이 찾아오는 테라스 정원 사진 3",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "text",
+      "id": "credit",
+      "heading": "크레딧",
+      "body": "<p>클라이언트 개인 · 디자인 변인환 · 시공 스튜디오 오아크 · 사진 변인환</p><p>출처 채널그린 포트폴리오</p>"
+    }
+  ]
+}

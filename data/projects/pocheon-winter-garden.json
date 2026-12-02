@@ -1,0 +1,101 @@
+{
+  "id": "pocheon-winter-garden",
+  "slug": "pocheon-winter-garden",
+  "meta": {
+    "title": "포천 국립수목원 ‘겨울정원’",
+    "subtitle": "겨울을 주제로 3개의 Zone으로 구성되어 볼거리가 있는 정원",
+    "category": "오픈스페이스",
+    "location": "경기 포천 국립수목원",
+    "region": "경기",
+    "pick": true,
+    "lat": 37.7486,
+    "lng": 127.1724,
+    "locationNote": "국립수목원 대표 위치로 표시합니다. 정원의 정확한 위치와 다를 수 있습니다.",
+    "mapLevel": 4,
+    "heroImage": "/images/projects/pocheon-winter-garden/hero.jpg",
+    "thumbnail": "/images/projects/pocheon-winter-garden/thumb.jpg",
+    "publishedAt": "2023-12-07",
+    "readingTime": 3,
+    "credit": {
+      "design": "오픈니스 스튜디오",
+      "photography": "변인환",
+      "editor": "채널그린"
+    },
+    "specs": [
+      {
+        "icon": "style",
+        "label": "분류",
+        "value": "오픈스페이스",
+        "unit": ""
+      },
+      {
+        "icon": "area",
+        "label": "대상지",
+        "value": "경기 포천 국립수목원",
+        "unit": ""
+      },
+      {
+        "icon": "completed",
+        "label": "시공",
+        "value": "스튜디오 오아크(변인환)",
+        "unit": ""
+      },
+      {
+        "icon": "duration",
+        "label": "공개",
+        "value": "2023.12",
+        "unit": ""
+      }
+    ]
+  },
+  "navigation": {
+    "prev": {
+      "slug": "jageun-somang",
+      "title": "작은소망"
+    },
+    "next": {
+      "slug": "van-have-cafe",
+      "title": "반헤이브 카페 조경"
+    }
+  },
+  "contentBlocks": [
+    {
+      "type": "text",
+      "id": "intro",
+      "heading": "프로젝트 소개",
+      "body": "<p>겨울을 주제로 3개의 Zone으로 구성되어 볼거리가 있는 정원</p>\n<p>나무 본연의 아름다움이 드러나는 겨울정원이며, 기존 수목원의 품종 전시에 집중하기 보다는 Story Telling이 있는 친숙한 정원으로 조성하였다.</p>"
+    },
+    {
+      "type": "image",
+      "id": "photo-1",
+      "heading": "",
+      "src": "/images/projects/pocheon-winter-garden/photo-1.jpg",
+      "alt": "포천 국립수목원 ‘겨울정원’ 정원 사진 1",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "text",
+      "id": "more",
+      "heading": "",
+      "body": "<p>정원은 3개의 Zone으로 구성되어 있다. 나무의 수피와 줄기, 열매를 관찰하는 정원인 “겨울의숲”. 갈빛의 잎새와 마른 꽃대를 감상하는 열린 공간인 “겨울의초지”. 겨울에도 생명력을 느낄 수 있는 상록수 정원인 “푸른겨울”이다.</p>\n<p>겨울 본연의 아름다움이 더 잘 드러나는 교목 수종으로 정원의 골격을 형성하고, 스토리텔링 주제 및 생태적 환경을 고려하여, 관목과 야생화를 선정하여 식재하였다.</p>"
+    },
+    {
+      "type": "image",
+      "id": "photo-2",
+      "heading": "",
+      "src": "/images/projects/pocheon-winter-garden/photo-2.jpg",
+      "alt": "포천 국립수목원 ‘겨울정원’ 정원 사진 2",
+      "aspectRatio": "3 / 2",
+      "caption": "",
+      "pins": []
+    },
+    {
+      "type": "text",
+      "id": "credit",
+      "heading": "크레딧",
+      "body": "<p>클라이언트 국립수목원 · 디자인 오픈니스 스튜디오 · 시공 스튜디오 오아크(변인환) · 사진 변인환</p><p>출처 채널그린 포트폴리오</p>"
+    }
+  ]
+}
